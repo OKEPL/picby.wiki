@@ -1,0 +1,1 @@
+Moodboard, screen design and flow chart is available [here](https://www.figma.com/file/QRHMglkPX5OUGOlLigdbjX/APLIKACJA-DLA-FUNDACJI?node-id=227%3A5077)
