@@ -10,9 +10,9 @@
 ## Running the app
 * Go to the picby_app folder
 * To run the app you need to have two terminal windows open. In one run `yarn start` this will start the [Metro Bundler](https://facebook.github.io/metro/). Keep it open and running
-* Tu start the android app run `yarn android` command. This will attempt to run the app on your phone (if connected) or run the emulator available in Android Studio.
+* To start the android app run `yarn android` command. This will attempt to run the app on your phone (if connected) or run the emulator available in Android Studio.
 
 ## Running the server
-* Be sure to install postgresql drivers `https://chocolatey.org/packages/postgresql` and download pgAdmin for windows[pgAdmin](https://www.pgadmin.org/download/)
+* Be sure to install postgresql drivers `https://chocolatey.org/packages/postgresql` and download pgAdmin for windows: [pgAdmin](https://www.pgadmin.org/download/).
 * using pgAdmin create user "test" with "test" password. Refer to `ormconfig.js` file for all setup values.
 * run `yarn start` to start the server
