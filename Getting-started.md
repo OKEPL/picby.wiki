@@ -14,5 +14,5 @@
 
 ## Running the server
 * Be sure to install postgresql drivers `https://chocolatey.org/packages/postgresql` and download pgAdmin for windows: [pgAdmin](https://www.pgadmin.org/download/).
-* using pgAdmin create user "test" with "test" password. Refer to `ormconfig.js` file for all setup values.
+* using pgAdmin create user "test" with "test" password. Refer to `picby_graphql_api/ormconfig.js` file for all setup values.
 * run `yarn start` to start the server
