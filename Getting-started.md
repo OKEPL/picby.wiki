@@ -5,6 +5,7 @@
 * Install yarn (we use it instead of npm) https://yarnpkg.com/lang/en/
 * Go to `picby_app` folder and run yarn install
 * Go to `picby_graphql_api` and run yarn install
+* Install redis: `choco install redis-64`
 * Install the latest Android Studio and setup emulator. Refer to: [ReactNative docs](https://facebook.github.io/react-native/docs/getting-started)
 
 ## Running the app
