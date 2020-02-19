@@ -14,6 +14,7 @@
 * To start the android app run `yarn android` command. This will attempt to run the app on your phone (if connected) or run the emulator available in Android Studio.
 
 ## Running the server
+* Go to the picby_graphql_api folder
 * Be sure to install postgresql drivers `https://chocolatey.org/packages/postgresql` and download pgAdmin for windows: [pgAdmin](https://www.pgadmin.org/download/).
 * using pgAdmin create user "test" with "test" password. Refer to `picby_graphql_api/ormconfig.js` file for all setup values.
 * run `yarn start` to start the server
